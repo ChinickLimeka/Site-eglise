@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shalom Tabernacle – Un lieu de paix, d'adoration et de communion" />
+  <title>Shalom Tabernacle</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-kKuJhhQ0t5kHb18PED9V8vcn3gPbWg03DBBzrM2FvTpVcHI2KJrwc7vC1YFxLmQaFgwERg52Xol8SFEUEl5+kA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#accueil" class="nav__logo">
+        <span class="nav__logo-icon"><i class="fa-solid fa-dove"></i></span>
+        <span class="nav__logo-text">Shalom <strong>Tabernacle</strong></span>
+      </a>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#accueil"    class="nav__link" data-section="accueil">Accueil</a></li>
+        <li><a href="#apropos"    class="nav__link" data-section="apropos">À Propos</a></li>
+        <li><a href="#horaires"   class="nav__link" data-section="horaires">Horaires</a></li>
+        <li><a href="#sermons"    class="nav__link" data-section="sermons">Sermons</a></li>
+        <li><a href="#equipe"     class="nav__link" data-section="equipe">Équipe</a></li>
+        <li><a href="#evenements" class="nav__link" data-section="evenements">Événements</a></li>
+        <li><a href="#galerie"    class="nav__link" data-section="galerie">Galerie</a></li>
+        <li><a href="#contact"    class="nav__link nav__link--cta" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="accueil">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal">Bienvenue chez nous</p>
+        <h1 class="hero__title reveal">Shalom Tabernacle</h1>
+        <p class="hero__subtitle reveal">Un lieu de paix, d'adoration et de communion</p>
+        <a href="#contact" class="btn btn--primary reveal">Nous rejoindre <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="hero__scroll">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section class="section apropos" id="apropos">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Qui sommes-nous</span>
+          <h2 class="section__title">À Propos de Shalom Tabernacle</h2>
+          <p class="section__subtitle">
+            Fondée sur la Parole de Dieu, Shalom Tabernacle est une famille de croyants unie dans la foi,
+            l'amour et le service. Notre passion est de voir des vies transformées par la grâce de Dieu.
+          </p>
+        </div>
+
+        <div class="apropos__grid">
+          <div class="apropos__text reveal">
+            <h3>Notre Mission</h3>
+            <p>
+              Nous avons pour mission de proclamer l'Évangile de Jésus-Christ, de former des disciples
+              engagés et de rayonner l'amour de Dieu dans notre communauté et au-delà des frontières.
+            </p>
+            <h3>Notre Vision</h3>
+            <p>
+              Être une église enracinée dans la prière, florissante dans l'adoration et active dans
+              le service – un phare de lumière et d'espérance pour tous ceux qui cherchent Dieu.
+            </p>
+            <a href="#horaires" class="btn btn--outline">Rejoignez-nous <i class="fa-solid fa-church"></i></a>
+          </div>
+
+          <div class="apropos__values">
+            <div class="value-card reveal">
+              <div class="value-card__icon"><i class="fa-solid fa-cross"></i></div>
+              <h4>Foi</h4>
+              <p>Ancrés dans la Parole de Dieu et guidés par Sa vérité.</p>
+            </div>
+            <div class="value-card reveal">
+              <div class="value-card__icon"><i class="fa-solid fa-heart"></i></div>
+              <h4>Amour</h4>
+              <p>S'aimer les uns les autres comme Christ nous a aimés.</p>
+            </div>
+            <div class="value-card reveal">
+              <div class="value-card__icon"><i class="fa-solid fa-people-group"></i></div>
+              <h4>Communauté</h4>
+              <p>Construire des liens forts et authentiques ensemble.</p>
+            </div>
+            <div class="value-card reveal">
+              <div class="value-card__icon"><i class="fa-solid fa-hands-helping"></i></div>
+              <h4>Service</h4>
+              <p>Servir Dieu et notre prochain avec humilité et joie.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HORAIRES ========== -->
+    <section class="section horaires" id="horaires">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Venez nous rejoindre</span>
+          <h2 class="section__title">Horaires des Cultes</h2>
+          <p class="section__subtitle">Nous vous accueillons avec joie à tous nos services. Chaque moment est une occasion de rencontrer Dieu.</p>
+        </div>
+
+        <div class="horaires__grid">
+          <div class="horaire-card reveal">
+            <div class="horaire-card__day">Dimanche</div>
+            <div class="horaire-card__icon"><i class="fa-solid fa-church"></i></div>
+            <h3 class="horaire-card__title">Culte Principal</h3>
+            <p class="horaire-card__time"><i class="fa-regular fa-clock"></i> 9h00 – 12h00</p>
+            <p class="horaire-card__desc">Notre culte principal avec adoration, prédication et communion fraternelle.</p>
+          </div>
+
+          <div class="horaire-card reveal">
+            <div class="horaire-card__day">Dimanche</div>
+            <div class="horaire-card__icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3 class="horaire-card__title">École du Dimanche</h3>
+            <p class="horaire-card__time"><i class="fa-regular fa-clock"></i> 9h00 – 10h00</p>
+            <p class="horaire-card__desc">Enseignement biblique pour enfants, jeunes et adultes par classes d'âge.</p>
+          </div>
+
+          <div class="horaire-card reveal">
+            <div class="horaire-card__day">Mercredi</div>
+            <div class="horaire-card__icon"><i class="fa-solid fa-bible"></i></div>
+            <h3 class="horaire-card__title">Étude Biblique</h3>
+            <p class="horaire-card__time"><i class="fa-regular fa-clock"></i> 18h00 – 20h00</p>
+            <p class="horaire-card__desc">Plongez en profondeur dans la Parole de Dieu chaque semaine.</p>
+          </div>
+
+          <div class="horaire-card reveal">
+            <div class="horaire-card__day">Vendredi</div>
+            <div class="horaire-card__icon"><i class="fa-solid fa-moon"></i></div>
+            <h3 class="horaire-card__title">Nuit de Prière</h3>
+            <p class="horaire-card__time"><i class="fa-regular fa-clock"></i> 21h00 – 00h00</p>
+            <p class="horaire-card__desc">Une nuit consacrée à l'intercession, à l'adoration et à la présence de Dieu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERMONS ========== -->
+    <section class="section sermons" id="sermons">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Messages inspirants</span>
+          <h2 class="section__title">Derniers Sermons</h2>
+          <p class="section__subtitle">Retrouvez nos derniers messages pour nourrir votre foi et approfondir votre relation avec Dieu.</p>
+        </div>
+
+        <div class="sermons__grid">
+          <article class="sermon-card reveal">
+            <div class="sermon-card__media">
+              <div class="sermon-card__thumb">
+                <span class="sermon-card__play"><i class="fa-solid fa-play"></i></span>
+              </div>
+              <span class="sermon-card__badge">Nouveau</span>
+            </div>
+            <div class="sermon-card__body">
+              <p class="sermon-card__series">Série : La Grâce Suffisante</p>
+              <h3 class="sermon-card__title">Sa Grâce est Suffisante</h3>
+              <p class="sermon-card__meta"><i class="fa-solid fa-user-tie"></i> Pasteur Emmanuel Dupont &nbsp;|&nbsp; <i class="fa-regular fa-calendar"></i> 30 Mars 2026</p>
+              <a href="#" class="btn btn--sm btn--primary">Écouter <i class="fa-solid fa-headphones"></i></a>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal">
+            <div class="sermon-card__media">
+              <div class="sermon-card__thumb sermon-card__thumb--2">
+                <span class="sermon-card__play"><i class="fa-solid fa-play"></i></span>
+              </div>
+            </div>
+            <div class="sermon-card__body">
+              <p class="sermon-card__series">Série : Marcher dans la Foi</p>
+              <h3 class="sermon-card__title">Foi : La Certitude de ce qu'on espère</h3>
+              <p class="sermon-card__meta"><i class="fa-solid fa-user-tie"></i> Pasteur Marie Konan &nbsp;|&nbsp; <i class="fa-regular fa-calendar"></i> 23 Mars 2026</p>
+              <a href="#" class="btn btn--sm btn--primary">Écouter <i class="fa-solid fa-headphones"></i></a>
+            </div>
+          </article>
+
+          <article class="sermon-card reveal">
+            <div class="sermon-card__media">
+              <div class="sermon-card__thumb sermon-card__thumb--3">
+                <span class="sermon-card__play"><i class="fa-solid fa-play"></i></span>
+              </div>
+            </div>
+            <div class="sermon-card__body">
+              <p class="sermon-card__series">Série : La Puissance de la Prière</p>
+              <h3 class="sermon-card__title">Priez sans Cesse</h3>
+              <p class="sermon-card__meta"><i class="fa-solid fa-user-tie"></i> Pasteur Jean Leblanc &nbsp;|&nbsp; <i class="fa-regular fa-calendar"></i> 16 Mars 2026</p>
+              <a href="#" class="btn btn--sm btn--primary">Écouter <i class="fa-solid fa-headphones"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="sermons__cta reveal">
+          <a href="#" class="btn btn--outline">Voir tous les sermons <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ÉQUIPE PASTORALE ========== -->
+    <section class="section equipe" id="equipe">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Nos bergers</span>
+          <h2 class="section__title">Équipe Pastorale</h2>
+          <p class="section__subtitle">Des hommes et femmes dévoués, appelés par Dieu pour vous accompagner dans votre parcours spirituel.</p>
+        </div>
+
+        <div class="equipe__grid">
+          <div class="pastor-card reveal">
+            <div class="pastor-card__photo">
+              <div class="pastor-card__avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="pastor-card__overlay">
+                <div class="pastor-card__social">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="pastor-card__info">
+              <h3>Pasteur Emmanuel Dupont</h3>
+              <p class="pastor-card__role">Pasteur Principal</p>
+              <p class="pastor-card__bio">Fidèle serviteur de Dieu depuis plus de 20 ans, guidant l'église avec sagesse et amour.</p>
+            </div>
+          </div>
+
+          <div class="pastor-card reveal">
+            <div class="pastor-card__photo">
+              <div class="pastor-card__avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="pastor-card__overlay">
+                <div class="pastor-card__social">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="pastor-card__info">
+              <h3>Pasteure Marie Konan</h3>
+              <p class="pastor-card__role">Pasteure Adjointe</p>
+              <p class="pastor-card__bio">Passionnée par l'enseignement de la Parole et le discipulat des femmes de l'église.</p>
+            </div>
+          </div>
+
+          <div class="pastor-card reveal">
+            <div class="pastor-card__photo">
+              <div class="pastor-card__avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="pastor-card__overlay">
+                <div class="pastor-card__social">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="pastor-card__info">
+              <h3>Frère David Moreau</h3>
+              <p class="pastor-card__role">Responsable Louange</p>
+              <p class="pastor-card__bio">Leader de l'équipe de louange, il conduit l'assemblée vers la présence de Dieu.</p>
+            </div>
+          </div>
+
+          <div class="pastor-card reveal">
+            <div class="pastor-card__photo">
+              <div class="pastor-card__avatar"><i class="fa-solid fa-user"></i></div>
+              <div class="pastor-card__overlay">
+                <div class="pastor-card__social">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="pastor-card__info">
+              <h3>Sœur Claire Ndoye</h3>
+              <p class="pastor-card__role">Responsable Jeunesse</p>
+              <p class="pastor-card__bio">Investie dans la formation et l'encadrement de la jeune génération de l'église.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ÉVÉNEMENTS ========== -->
+    <section class="section evenements" id="evenements">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Agenda</span>
+          <h2 class="section__title">Événements à Venir</h2>
+          <p class="section__subtitle">Rejoignez-nous pour ces moments spéciaux de communion et de célébration.</p>
+        </div>
+
+        <div class="evenements__list">
+          <div class="event-card reveal">
+            <div class="event-card__date">
+              <span class="event-card__day">20</span>
+              <span class="event-card__month">Avr</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Culte Spécial</span>
+              <h3 class="event-card__title">Célébration de Pâques</h3>
+              <p class="event-card__desc">Rejoignez-nous pour une célébration exceptionnelle de la résurrection de notre Seigneur Jésus-Christ.</p>
+              <p class="event-card__info"><i class="fa-regular fa-clock"></i> 9h00 &nbsp;&nbsp; <i class="fa-solid fa-location-dot"></i> Salle principale</p>
+            </div>
+            <a href="#" class="event-card__btn btn btn--outline">Détails <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="event-card reveal">
+            <div class="event-card__date">
+              <span class="event-card__day">10</span>
+              <span class="event-card__month">Mai</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Conférence</span>
+              <h3 class="event-card__title">Conférence Femmes de Foi 2026</h3>
+              <p class="event-card__desc">Une conférence pour fortifier, encourager et équiper les femmes dans leur marche avec Dieu.</p>
+              <p class="event-card__info"><i class="fa-regular fa-clock"></i> 10h00 &nbsp;&nbsp; <i class="fa-solid fa-location-dot"></i> Grande salle</p>
+            </div>
+            <a href="#" class="event-card__btn btn btn--outline">Détails <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="event-card reveal">
+            <div class="event-card__date">
+              <span class="event-card__day">01</span>
+              <span class="event-card__month">Juin</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Jeunesse</span>
+              <h3 class="event-card__title">Camp Jeunesse 2026</h3>
+              <p class="event-card__desc">Un weekend de retraite spirituelle, de formation et de fraternité pour les jeunes de l'église.</p>
+              <p class="event-card__info"><i class="fa-regular fa-clock"></i> Toute la journée &nbsp;&nbsp; <i class="fa-solid fa-location-dot"></i> Centre de retraite</p>
+            </div>
+            <a href="#" class="event-card__btn btn btn--outline">Détails <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALERIE ========== -->
+    <section class="section galerie" id="galerie">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Nos moments</span>
+          <h2 class="section__title">Galerie Photos</h2>
+          <p class="section__subtitle">Des instants précieux de communion, d'adoration et de vie communautaire.</p>
+        </div>
+
+        <div class="galerie__grid">
+          <div class="galerie__item galerie__item--large reveal" data-index="0">
+            <div class="galerie__placeholder">
+              <i class="fa-solid fa-church"></i>
+              <span>Culte du Dimanche</span>
+            </div>
+            <div class="galerie__hover"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="galerie__item reveal" data-index="1">
+            <div class="galerie__placeholder">
+              <i class="fa-solid fa-music"></i>
+              <span>Louange &amp; Adoration</span>
+            </div>
+            <div class="galerie__hover"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="galerie__item reveal" data-index="2">
+            <div class="galerie__placeholder">
+              <i class="fa-solid fa-users"></i>
+              <span>Fraternité</span>
+            </div>
+            <div class="galerie__hover"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="galerie__item reveal" data-index="3">
+            <div class="galerie__placeholder">
+              <i class="fa-solid fa-book-open"></i>
+              <span>Étude Biblique</span>
+            </div>
+            <div class="galerie__hover"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="galerie__item reveal" data-index="4">
+            <div class="galerie__placeholder">
+              <i class="fa-solid fa-child-reaching"></i>
+              <span>École du Dimanche</span>
+            </div>
+            <div class="galerie__hover"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="galerie__item galerie__item--wide reveal" data-index="5">
+            <div class="galerie__placeholder">
+              <i class="fa-solid fa-star"></i>
+              <span>Événement Spécial</span>
+            </div>
+            <div class="galerie__hover"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" id="lightboxClose" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+        <div class="lightbox__content" id="lightboxContent"></div>
+        <button class="lightbox__prev" id="lightboxPrev" aria-label="Précédent"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox__next" id="lightboxNext" aria-label="Suivant"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Restons connectés</span>
+          <h2 class="section__title">Contactez-Nous</h2>
+          <p class="section__subtitle">Nous serons heureux de vous accueillir et de répondre à toutes vos questions.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__info-item">
+              <div class="contact__info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4>Adresse</h4>
+                <p>123 Rue de la Paix<br />75000 Paris, France</p>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h4>Téléphone</h4>
+                <p>+33 1 23 45 67 89</p>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <p>contact@shalomtabernacle.fr</p>
+              </div>
+            </div>
+
+            <div class="contact__social">
+              <h4>Suivez-nous</h4>
+              <div class="contact__social-links">
+                <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="YouTube" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+
+            <div class="contact__map reveal">
+              <div class="map-placeholder">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <p>Carte Google Maps</p>
+                <span>123 Rue de la Paix, Paris</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse e-mail</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.fr" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" placeholder="Sujet de votre message" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Envoyer le message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i> Message envoyé ! Nous vous répondrons bientôt.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#accueil" class="footer__logo">
+            <i class="fa-solid fa-dove"></i> Shalom <strong>Tabernacle</strong>
+          </a>
+          <p>Un lieu de paix, d'adoration et de communion. Venez comme vous êtes, repartez transformés.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4>Liens Rapides</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À Propos</a></li>
+            <li><a href="#horaires">Horaires</a></li>
+            <li><a href="#sermons">Sermons</a></li>
+            <li><a href="#equipe">Équipe</a></li>
+            <li><a href="#evenements">Événements</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#horaires">Culte du Dimanche</a></li>
+            <li><a href="#horaires">École du Dimanche</a></li>
+            <li><a href="#horaires">Étude Biblique</a></li>
+            <li><a href="#horaires">Nuit de Prière</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4>Nous Trouver</h4>
+          <p><i class="fa-solid fa-location-dot"></i> 123 Rue de la Paix, 75000 Paris</p>
+          <p><i class="fa-solid fa-phone"></i> +33 1 23 45 67 89</p>
+          <p><i class="fa-solid fa-envelope"></i> contact@shalomtabernacle.fr</p>
+          <p class="footer__hours"><i class="fa-regular fa-clock"></i> Dimanche : 9h00 – 12h00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Shalom Tabernacle – Tous droits réservés</p>
+        <p>Fait avec <i class="fa-solid fa-heart" style="color:var(--red)"></i> pour la gloire de Dieu</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
